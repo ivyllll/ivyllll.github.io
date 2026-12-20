@@ -9,37 +9,95 @@
   inset: (x: 0pt, y: 3pt),
   align: (x, y) => (left, left).at(x),
 
+  [#strong([\[ICLR'27\]])], [#link("https://arxiv.org/abs/2611.28613")[Internalized Experience: How Training Data Shapes Memory Formation in LLMs]],
+  [], [*Xianxuan Long*, Xinnan Dai, Kai Guo, Jiliang Tang],
+  [], [_International Conference on Learning Representations_, 2027],
+  [],[],
 
+  [#strong([\[EMNLP'26\]])], [#link("https://arxiv.org/abs/2510.12680")[Demystifying Hybrid Thinking: Can LLMs Truly Switch Between Think and No-Think?]],
+  [], [Shouren Wang\*, Wang Yang\*, *Xianxuan Long*, Debargha Ganguly, Qifan Wang, Vipin Chaudhary, Xiaotian Han],
+  [], [_Conference on Empirical Methods in Natural Language Processing_, 2026],
+  [],[],
 
-[#strong([\[EMNLP'25 #linebreak() Main, Oral\]])],  [#link("https://www.arxiv.org/pdf/2507.22149")[When Truthful Representations Flip Under Deceptive Instructions?]],
-  [], [*Xianxuan Long* , Yao Fu, Runchao Li, Mu Sheng, Haotian Yu, Xiaotian Han, Pan Li],
+  [#strong([\[NeurIPS'26\]])], [#link("https://arxiv.org/abs/2606.12898")[Magnifying What Matters: Attention-Guided Adaptive Rendering for Visual Text Comprehension]],
+  [], [Shenglai Zeng, Qirui Wang, Kai Guo, Xinnan Dai, *Xianxuan Long*, Hui Liu],
+  [], [_Advances in Neural Information Processing Systems_, 2026],
+  [],[],
+
+  [#strong([\[AACL'26\]])], [#link("https://arxiv.org/abs/2606.04315")[Exploring Cross-Scenario Generality of Agentic Memory Systems: Diagnostics and a Strong Baseline]],
+  [], [Zhikai Chen, Jialiang Gu, Junyu Yin, *Xianxuan Long*, Shenglai Zeng, Xiaoze Liu, Kai Guo, Keren Zhou, Jiliang Tang],
+  [], [_Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics_, 2026],
+  [],[],
+
+  [#strong([\[COLM'26\]])], [#link("https://arxiv.org/abs/2604.27201")[Path-Lock Expert: Separating Reasoning Mode in Hybrid Thinking via Architecture-Level Separation]],
+  [], [Shouren Wang, Wang Yang, Chuang Ma, Debargha Ganguly, Vikash Singh, Chaoda Song, Xinpeng Li, *Xianxuan Long*, Vipin Chaudhary, Xiaotian Han],
+  [], [_Conference on Language Modeling_, 2026],
+  [],[],
+
+  [#strong([\[ACL'26 #linebreak() Main\]])], [#link("https://aclanthology.org/2026.acl-long.1977/")[JW-SVD: Bridging the Cross-Modal Mismatch in Post-Training MLLM Compression]],
+  [], [Runchao Li, Yao Fu, Mu Sheng, Haotian Yu, *Xianxuan Long*, Kenneth A. Loparo],
+  [], [_Annual Meeting of the Association for Computational Linguistics_, 2026],
+  [],[],
+
+  [#strong([\[EMNLP'25 #linebreak() Main, Oral\]])], [#link("https://aclanthology.org/2025.emnlp-main.826/")[When Truthful Representations Flip Under Deceptive Instructions?]],
+  [], [*Xianxuan Long*, Yao Fu, Runchao Li, Mu Sheng, Haotian Yu, Xiaotian Han, Pan Li],
   [], [_Conference on Empirical Methods in Natural Language Processing_, 2025],
   [],[],
 
-
-
-   [#strong([\[EMNLP'25 #linebreak() Main\]])], [#link("https://arxiv.org/pdf/2508.19432")[Quantized but Deceptive? A Multi-Dimensional Truthfulness Evaluation of Quantized LLMs]],
-  [], [Yao Fu, *Xianxuan Long*, Runchao Li, Mu Sheng, Haotian Yu, Xiaotian Han, Pan Li],
+  [#strong([\[EMNLP'25 #linebreak() Main\]])], [#link("https://aclanthology.org/2025.emnlp-main.1548/")[Quantized but Deceptive? A Multi-Dimensional Truthfulness Evaluation of Quantized LLMs]],
+  [], [Yao Fu, *Xianxuan Long*, Runchao Li, Haotian Yu, Mu Sheng, Xiaotian Han, Yu Yin, Pan Li],
   [], [_Conference on Empirical Methods in Natural Language Processing_, 2025],
   [],[],
 
- [#strong([\[EMNLP'25#linebreak() Findings\]])], [#link("")[Pruning Weights but Not Truth: Safeguarding Truthfulness While Pruning LLMs]],
+  [#strong([\[EMNLP'25 #linebreak() Findings\]])], [#link("https://aclanthology.org/2025.findings-emnlp.1130/")[Pruning Weights but Not Truth: Safeguarding Truthfulness While Pruning LLMs]],
   [], [Yao Fu, Runchao Li, *Xianxuan Long*, Haotian Yu, Xiaotian Han, Yu Yin, Pan Li],
-  [], [_Conference on Empirical Methods in Natural Language Processing_, 2025],
+  [], [_Findings of the Association for Computational Linguistics: EMNLP_, 2025],
   [],[],
 
- [#strong([\[EMNLP'25#linebreak() Findings\]])], [#link("https://arxiv.org/html/2507.20030v1")[FAEDKV: Infinite-Window Fourier Transform for Unbiased KV Cache Compression]],
+  [#strong([\[EMNLP'25 #linebreak() Findings\]])], [#link("https://aclanthology.org/2025.findings-emnlp.914/")[FAEDKV: Infinite-Window Fourier Transform for Unbiased KV Cache Compression]],
   [], [Runchao Li, Yao Fu, Mu Sheng, *Xianxuan Long*, Haotian Yu, Pan Li],
-  [], [_Conference on Empirical Methods in Natural Language Processing_, 2025],
+  [], [_Findings of the Association for Computational Linguistics: EMNLP_, 2025],
   [],[],
 
-  [*[J-STARS'24]*], [#link("https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10310087")[SASiamNet: Self-Adaptive Siamese Network for Change Detection of Remote Sensing Image]],
+  [*[J-STARS'24]*], [#link("https://doi.org/10.1109/JSTARS.2023.3330753")[SASiamNet: Self-Adaptive Siamese Network for Change Detection of Remote Sensing Image]],
   [], [*Xianxuan Long*, Wei Zhuang, Min Xia, Kai Hu, Haifeng Lin],
   [], [_IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing_, 2024],
   [],[],
 
 )
 
+#text(size: 8pt)[\* Equal contribution.]
+
+=== 📄 Preprints
+
+#table(
+  columns: (0.8in, 1fr),
+  stroke: none,
+  column-gutter: 0.2in,
+  inset: (x: 0pt, y: 3pt),
+  align: (x, y) => (left, left).at(x),
+
+  [#strong([\[arXiv'26\]])], [#link("https://arxiv.org/abs/2606.17328")[MemTrace: Probing What Final Accuracy Misses in Long-Term Memory]],
+  [], [*Xianxuan Long*, Zhikai Chen, Shenglai Zeng, Shouren Wang, Kai Guo, Jiliang Tang],
+  [], [_arXiv preprint_, 2026],
+  [],[],
+
+  [#strong([\[arXiv'26\]])], [#link("https://arxiv.org/abs/2602.16039")[How Uncertain Is the Grade? A Benchmark of Uncertainty Metrics for LLM-Based Automatic Assessment]],
+  [], [Hang Li, Kaiqi Yang, *Xianxuan Long*, Fedor Filippov, Yucheng Chu, Yasemin Copur-Gencturk, Peng He, Cory Miller, Namsoo Shin, Joseph Krajcik, Hui Liu, Jiliang Tang],
+  [], [_arXiv preprint_, 2026],
+  [],[],
+
+  [#strong([\[arXiv'25\]])], [#link("https://arxiv.org/abs/2510.08613")[GraphGhost: Tracing Structures Behind Large Language Models]],
+  [], [Xinnan Dai, *Xianxuan Long*, Chung-Hsiang Lo, Kai Guo, Shenglai Zeng, Dongsheng Luo, Jiliang Tang],
+  [], [_arXiv preprint_, 2025],
+  [],[],
+
+  [#strong([\[arXiv'24\]])], [#link("https://arxiv.org/abs/2411.16991")[Dynamic Self-Distillation via Previous Mini-batches for Fine-tuning Small Language Models]],
+  [], [Yao Fu, Yin Yu, Xiaotian Han, Runchao Li, *Xianxuan Long*, Haotian Yu, Pan Li],
+  [], [_arXiv preprint_, 2024],
+  [],[],
+
+)
 
 
 /*
